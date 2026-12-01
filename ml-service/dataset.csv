@@ -1,0 +1,74 @@
+
+text,intent
+hello,greeting
+hi,greeting
+hey,greeting
+namaste,greeting
+नमस्ते,greeting
+नमस्कार,greeting
+आप कैसे हैं,greeting
+हेलो,greeting
+tell me about kedarnath,destination_info
+information about nainital,destination_info
+describe rishikesh,destination_info
+what is mussoorie famous for,destination_info
+केदारनाथ के बारे में बताइए,destination_info
+नैनीताल की जानकारी दीजिए,destination_info
+ऋषिकेश के बारे में बताओ,destination_info
+मसूरी कहां स्थित है,destination_info
+best time to visit uttarakhand,best_season
+when should i visit nainital,best_season
+best season for kedarnath,best_season
+which month is good for mussoorie,best_season
+उत्तराखंड घूमने का सबसे अच्छा समय क्या है,best_season
+नैनीताल कब जाना चाहिए,best_season
+केदारनाथ यात्रा कब शुरू होती है,best_season
+मसूरी जाने का सही मौसम कौन सा है,best_season
+famous temples in uttarakhand,temples
+tell me about temples in uttarakhand,temples
+which temples should i visit,temples
+famous temple near kedarnath,temples
+उत्तराखंड के प्रसिद्ध मंदिर बताइए,temples
+केदारनाथ मंदिर के बारे में बताओ,temples
+उत्तराखंड में कौन से मंदिर प्रसिद्ध हैं,temples
+बद्रीनाथ मंदिर कहां है,temples
+best trekking places in uttarakhand,trekking
+tell me about trekking in uttarakhand,trekking
+popular treks in the himalayas,trekking
+suggest a trek near uttarakhand,trekking
+उत्तराखंड में अच्छे ट्रेक कौन से हैं,trekking
+ट्रेकिंग के लिए अच्छी जगह बताओ,trekking
+केदारकांठा ट्रेक की जानकारी दो,trekking
+उत्तराखंड के प्रसिद्ध ट्रेक बताइए,trekking
+famous food of uttarakhand,food
+what should i eat in uttarakhand,food
+tell me about local dishes,food
+popular traditional food,food
+उत्तराखंड का प्रसिद्ध खाना क्या है,food
+गढ़वाली भोजन के बारे में बताइए,food
+उत्तराखंड के पारंपरिक व्यंजन बताओ,food
+यहां का स्थानीय खाना क्या है,food
+famous festivals of uttarakhand,festivals
+tell me about local festivals,festivals
+which festivals are celebrated in uttarakhand,festivals
+traditional fairs in uttarakhand,festivals
+उत्तराखंड के प्रसिद्ध त्योहार बताइए,festivals
+यहां कौन से मेले लगते हैं,festivals
+उत्तराखंड के पारंपरिक उत्सव कौन से हैं,festivals
+हरेला त्योहार क्या है,festivals
+give me travel tips for uttarakhand,travel_tips
+what should i pack for my trip,travel_tips
+tips for travelling in mountains,travel_tips
+how can i plan my uttarakhand trip,travel_tips
+उत्तराखंड यात्रा के लिए सुझाव दीजिए,travel_tips
+पहाड़ों में यात्रा करते समय क्या ध्यान रखें,travel_tips
+यात्रा में क्या सामान ले जाना चाहिए,travel_tips
+उत्तराखंड घूमने की योजना कैसे बनाएं,travel_tips
+bye,goodbye
+goodbye,goodbye
+see you later,goodbye
+thank you goodbye,goodbye
+अलविदा,goodbye
+फिर मिलेंगे,goodbye
+धन्यवाद,goodbye
+ठीक है फिर मिलते हैं,goodbye
